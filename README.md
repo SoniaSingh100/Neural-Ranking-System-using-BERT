@@ -42,7 +42,7 @@ Robust performance across diverse text inputs
 ├── README.md                            # Project documentation
 ├── requirements.txt                     # Dependencies
 🛠️ Installation
-git clone https://github.com/your-username/neural-ranking-bert.git
+git clone https://github.com/SoniaSingh100/neural-ranking-bert.git
 cd neural-ranking-bert
 pip install -r requirements.txt
 ▶️ Usage
